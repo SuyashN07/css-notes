@@ -1,0 +1,11 @@
+div {
+    height: 100px;
+    width: 200px;
+    background-image: url("../aot.jpg");
+    background-size: cover;
+    color: white;
+    border-radius: 7%;
+    position: fixed;
+    right: 0px;
+    top: 50px;
+}

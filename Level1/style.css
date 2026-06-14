@@ -1,0 +1,71 @@
+* {
+    color:grey
+}
+
+h1 {
+    color:green;
+    text-decoration: red dotted underline;
+}
+
+#heading1 {
+    color:lightgreen;
+    font-weight: normal;
+}
+
+#heading2 {
+    color:lime;
+    font-weight: bold;
+}
+
+#heading3 {
+    font-weight:bolder;
+}
+
+#heading4 {
+    font-weight:100;
+}
+
+.my-class {
+    color:magenta;
+}
+
+p {
+    color:aquamarine;
+}
+
+button {
+    color:teal;
+    background-color:blue;
+}
+
+body {
+    background-color: black;
+}
+
+p {
+    text-align: justify;
+}
+
+a {
+    text-decoration: none;
+}
+
+#one {
+    font-family: Arial;
+}
+
+#two {
+    font-family: roboto,cursive;
+    line-height: 20px;
+    text-transform: capitalize;
+}
+
+#three {
+    font-size: 25px;
+    text-transform: lowercase;
+}
+
+#four {
+    font-size: 10px;
+    text-transform: capitalize;
+}

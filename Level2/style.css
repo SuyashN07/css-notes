@@ -1,0 +1,41 @@
+div {
+    /* height: 100px;
+    background-color: pink;
+    display: inline; */
+    /* width: 100px; */
+    /* border-width: 2px;
+    border-style: solid;
+    border-color: brown; */
+    /* border: 2px solid brown;
+    /* border-radius: 25%; 
+    padding: 10px 20px 30px 40px;
+    /* margin-top:20px;
+    margin-bottom:5px; 
+    margin: 10px 20px 10px 20px;  */
+
+    height: 100px;
+    width: 100px;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+    background-color: rgba(255, 0, 0, 0.1);
+}
+
+#box {
+    visibility:none;
+}
+
+button {
+    display: block;
+}
+
+h1{
+    width: 200px;
+    height: 50px;
+    background-color: aquamarine;
+    /* border-width: 3px;
+    border-style: solid;
+    border-color: red; */
+    border: 4px solid black;
+    text-align: center;
+}

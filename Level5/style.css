@@ -1,0 +1,68 @@
+/* * {
+    background-color: rgb(27,27,50);
+}
+
+div {
+    height: 100px;
+    width: 100px;
+    background-color: dodgerblue;
+    border: 2px solid black;
+    color: azure;
+    /* transition-property: all;
+    transition-duration: 1.5s;
+    transition-timing-function: ease-in;
+    transition-delay: 0.001ms; 
+    position: absolute;
+    top: 200px;
+    left: 500px;
+    transition: all 1s ease-in-out 1ms;
+    /* transform: rotate(360deg); 
+}
+
+div:hover {
+    background-color: darkcyan;
+    color: beige;
+    font-size: 2em;
+    /* transform: translate(50px,200px); 
+    /* transform: skew(90deg); 
+}
+
+div:active {
+    background-color: darkblue;
+    color: aliceblue;
+}
+ */
+
+/* Animation Elements */
+
+* {
+    background-color: rgb(27,27,55);
+}
+
+div {
+    height: 100px;
+    width: 100px;
+    background-color: dodgerblue;
+    border: 2px solid black;
+    color: azure;
+    position: absolute;
+    left: 500px;
+    top: 200px;
+    animation: colorAnimate 3s ease-in-out 0s 5
+}
+
+@keyframes colorAnimate {
+    from {background-color: dodgerblue;}
+    to {background-color: darkcyan;}
+}
+
+/* div:hover {
+    background-color: darkcyan;
+    color: beige;
+    font-size: 2em;
+} */
+
+div:active {
+    background-color: darkblue;
+    color: aliceblue;
+}

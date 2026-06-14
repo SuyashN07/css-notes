@@ -1,0 +1,32 @@
+/* ul {
+    display: flex;
+    background-color: pink;
+    justify-content: space-evenly;
+}
+
+a {
+    text-decoration: none;
+    background-color:white;
+    color: rgba(219, 50, 213, 0.827);
+}
+
+li {
+    list-style-type: none;
+    display: inline;
+}  */
+
+#outer {
+    height: 400px;
+    width: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aquamarine;
+}
+
+#inner {
+    background-color: #1f1120;
+    height: 200px;
+    width: 200px;
+}
+

@@ -1,0 +1,70 @@
+/* #box1 {
+    height: 100px;
+    width: 16rem;
+    background-color: green;
+    font-size: 20px;
+}
+
+#box2 {
+    background-color: yellow;
+    width: 5em;
+    margin-left: 10%;
+    font-size: 2em;
+    height: 10 vh;
+} */
+
+/* div {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+    position: static;
+}
+
+#box2 {
+    position: relative;
+    top: 10px;
+    left: 10px;
+}
+
+#box3 {
+    position: sticky;
+    top:10px;
+    left: 20px;
+}
+
+#box4 {
+    position: fixed;
+    top :0px;
+} */
+
+div {
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+
+}
+
+body {
+    background-image: url("aot.jpg");
+    background-size: cover;
+}
+
+#box1 {
+    background-color: #ef476f;
+    background-image: url("aot.jpg");
+    background-size: contain;
+}
+
+#box2 {
+    background-color: #ffd166;
+}
+
+#box3 {
+    background-color: #06d6a0;
+}
+
+#box4 {
+    background-color: #118ab2;
+}

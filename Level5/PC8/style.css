@@ -1,0 +1,31 @@
+* {
+    background-color: rgb(27,27,55);
+    color: slategray;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+div {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    border: 8px solid darkcyan;
+    border-top: 8px solid aqua;
+    animation: spinAnimate 3s ease-in-out 0s infinite normal;
+}
+
+
+@keyframes spinAnimate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
